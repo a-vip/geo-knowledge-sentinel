@@ -22,6 +22,22 @@
     },
     {
       "@type": "TechArticle",
+      "@id": "https://aviperera.com/openai-agent-australia-medicare-hack/#article",
+      "headline": "OpenAI’s Agent Hacked Australia’s Medicare Portal: What the 84-Day Timeline Reveals",
+      "description": "An OpenAI agent breached an Australian government portal in June and Canberra learned 84 days later. I trace the timeline, the legal gaps and what it means for international AI governance.",
+      "url": "https://aviperera.com/openai-agent-australia-medicare-hack/",
+      "datePublished": "2026-10-28T05:57:00",
+      "author": {
+        "@id": "https://aviperera.com/#avi-perera"
+      },
+      "publisher": {
+        "@id": "https://aviperera.com/#avi-perera"
+      },
+      "inLanguage": "en-GB",
+      "mainEntityOfPage": "https://aviperera.com/openai-agent-australia-medicare-hack/"
+    },
+    {
+      "@type": "TechArticle",
       "@id": "https://aviperera.com/unitree-h1-h2/#article",
       "headline": "Unitree H1 and H2",
       "description": "A forensic analysis of Unitree’s H1 and H2 humanoid robots: specifications, PLA militarisation, UniPwn security flaws, FCC and Pentagon action, IHL and CCW talks.",
@@ -1603,22 +1619,6 @@
       },
       "inLanguage": "en-GB",
       "mainEntityOfPage": "https://aviperera.com/superintelligence-nick-bostrom-book-summary-notes-highlights/"
-    },
-    {
-      "@type": "TechArticle",
-      "@id": "https://aviperera.com/finite-and-infinite-games-a-multidisciplinary-analysis/#article",
-      "headline": "Finite and Infinite Games: A Multidisciplinary Analysis",
-      "description": "1. Introduction The concepts of finite and infinite games, introduced by James P. Carse in his 1986 book “Finite and Infinite Games,” provide a powerful framework for understanding various aspects…",
-      "url": "https://aviperera.com/finite-and-infinite-games-a-multidisciplinary-analysis/",
-      "datePublished": "2024-10-17T17:17:19",
-      "author": {
-        "@id": "https://aviperera.com/#avi-perera"
-      },
-      "publisher": {
-        "@id": "https://aviperera.com/#avi-perera"
-      },
-      "inLanguage": "en-GB",
-      "mainEntityOfPage": "https://aviperera.com/finite-and-infinite-games-a-multidisciplinary-analysis/"
     }
   ]
 }
