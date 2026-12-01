@@ -22,6 +22,22 @@
     },
     {
       "@type": "TechArticle",
+      "@id": "https://aviperera.com/us-midterms-2026-results-what-it-means/#article",
+      "headline": "US Midterm Elections 2026 Results: Democrats Win Congress, and What It Means for the World",
+      "description": "Democrats won the House and Senate in the 2026 US midterms. Results, charts, redistricting, election law, war powers and AI policy explained.",
+      "url": "https://aviperera.com/us-midterms-2026-results-what-it-means/",
+      "datePublished": "2026-12-01T09:20:05",
+      "author": {
+        "@id": "https://aviperera.com/#avi-perera"
+      },
+      "publisher": {
+        "@id": "https://aviperera.com/#avi-perera"
+      },
+      "inLanguage": "en-GB",
+      "mainEntityOfPage": "https://aviperera.com/us-midterms-2026-results-what-it-means/"
+    },
+    {
+      "@type": "TechArticle",
       "@id": "https://aviperera.com/openai-agent-australia-medicare-hack/#article",
       "headline": "OpenAI’s Agent Hacked Australia’s Medicare Portal: What the 84-Day Timeline Reveals",
       "description": "An OpenAI agent breached an Australian government portal in June and Canberra learned 84 days later. I trace the timeline, the legal gaps and what it means for international AI governance.",
@@ -1603,22 +1619,6 @@
       },
       "inLanguage": "en-GB",
       "mainEntityOfPage": "https://aviperera.com/the-perfection-trap-thomas-curran-book-summary-notes-highlights/"
-    },
-    {
-      "@type": "TechArticle",
-      "@id": "https://aviperera.com/superintelligence-nick-bostrom-book-summary-notes-highlights/#article",
-      "headline": "Superintelligence (Nick Bostrom) – Book Summary, Notes & Highlights",
-      "description": "Discover Superintelligence by Nick Bostrom, a pioneering exploration of the risks posed by future AI systems surpassing human intelligence. Learn about the challenges in controlling AI and ensuring it",
-      "url": "https://aviperera.com/superintelligence-nick-bostrom-book-summary-notes-highlights/",
-      "datePublished": "2024-10-18T08:26:00",
-      "author": {
-        "@id": "https://aviperera.com/#avi-perera"
-      },
-      "publisher": {
-        "@id": "https://aviperera.com/#avi-perera"
-      },
-      "inLanguage": "en-GB",
-      "mainEntityOfPage": "https://aviperera.com/superintelligence-nick-bostrom-book-summary-notes-highlights/"
     }
   ]
 }
