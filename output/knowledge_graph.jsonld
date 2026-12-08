@@ -22,6 +22,70 @@
     },
     {
       "@type": "TechArticle",
+      "@id": "https://aviperera.com/tpnw-first-review-conference-2026-analysis/#article",
+      "headline": "The First Review Conference of the TPNW (2026): Outcomes, AI–Nuclear Risks, and the Architecture of Nuclear Justice",
+      "description": "A comprehensive legal, scientific, and diplomatic analysis of the inaugural TPNW Review Conference (30 Nov – 4 Dec 2026, UN Headquarters), examining its nine consensus decisions, permanent Scientific ",
+      "url": "https://aviperera.com/tpnw-first-review-conference-2026-analysis/",
+      "datePublished": "2026-12-08T08:10:11",
+      "author": {
+        "@id": "https://aviperera.com/#avi-perera"
+      },
+      "publisher": {
+        "@id": "https://aviperera.com/#avi-perera"
+      },
+      "inLanguage": "en-GB",
+      "mainEntityOfPage": "https://aviperera.com/tpnw-first-review-conference-2026-analysis/"
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://aviperera.com/be-ready-britain-preparing-for-war-storms/#article",
+      "headline": "Be Ready: Britain Is Preparing for War and Telling Households It Is About Storms",
+      "description": "The UK’s Be Ready campaign asks households to hold three days of supplies. The Defence Secretary says Britain has 1,000 days to be ready to fight and win. Avi Perera examines the gap between the two m",
+      "url": "https://aviperera.com/be-ready-britain-preparing-for-war-storms/",
+      "datePublished": "2026-12-04T06:05:49",
+      "author": {
+        "@id": "https://aviperera.com/#avi-perera"
+      },
+      "publisher": {
+        "@id": "https://aviperera.com/#avi-perera"
+      },
+      "inLanguage": "en-GB",
+      "mainEntityOfPage": "https://aviperera.com/be-ready-britain-preparing-for-war-storms/"
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://aviperera.com/shahed-136-geran-2/#article",
+      "headline": "Shahed Drone (Shahed 136 / Geran 2)",
+      "description": "A forensic report on the Shahed 136 and Geran 2: specifications, autonomy, international law, war crimes exposure and what it means for AI governance.",
+      "url": "https://aviperera.com/shahed-136-geran-2/",
+      "datePublished": "2026-12-03T06:16:23",
+      "author": {
+        "@id": "https://aviperera.com/#avi-perera"
+      },
+      "publisher": {
+        "@id": "https://aviperera.com/#avi-perera"
+      },
+      "inLanguage": "en-GB",
+      "mainEntityOfPage": "https://aviperera.com/shahed-136-geran-2/"
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://aviperera.com/ccw-review-conference-2026/#article",
+      "headline": "CCW Review Conference 2026 Outcome: States Agree to “Elaborate” an Autonomous Weapons Instrument, Not Negotiate One",
+      "description": "Russia blocked the agenda on day one, and on Saturday morning 128 states agreed to elaborate, not negotiate, an autonomous weapons instrument by 2028. What the CCW decided, what the final day revealed",
+      "url": "https://aviperera.com/ccw-review-conference-2026/",
+      "datePublished": "2026-12-02T05:27:52",
+      "author": {
+        "@id": "https://aviperera.com/#avi-perera"
+      },
+      "publisher": {
+        "@id": "https://aviperera.com/#avi-perera"
+      },
+      "inLanguage": "en-GB",
+      "mainEntityOfPage": "https://aviperera.com/ccw-review-conference-2026/"
+    },
+    {
+      "@type": "TechArticle",
       "@id": "https://aviperera.com/us-midterms-2026-results-what-it-means/#article",
       "headline": "US Midterm Elections 2026 Results: Democrats Win Congress, and What It Means for the World",
       "description": "Democrats won the House and Senate in the 2026 US midterms. Results, charts, redistricting, election law, war powers and AI policy explained.",
@@ -1555,70 +1619,6 @@
       },
       "inLanguage": "en-GB",
       "mainEntityOfPage": "https://aviperera.com/the-impact-of-ai-on-employment-navigating-the-shifting-job-landscape-in-2024/"
-    },
-    {
-      "@type": "TechArticle",
-      "@id": "https://aviperera.com/implementing-ethical-ai-in-small-businesses-a-practical-guide-2024/#article",
-      "headline": "Implementing Ethical AI in Small Businesses: A Practical Guide (2024)",
-      "description": "Discover how to implement ethical AI in your small business with our comprehensive 2024 guide. Learn practical steps, best practices, and key considerations for responsible AI adoption.",
-      "url": "https://aviperera.com/implementing-ethical-ai-in-small-businesses-a-practical-guide-2024/",
-      "datePublished": "2024-10-22T06:17:42",
-      "author": {
-        "@id": "https://aviperera.com/#avi-perera"
-      },
-      "publisher": {
-        "@id": "https://aviperera.com/#avi-perera"
-      },
-      "inLanguage": "en-GB",
-      "mainEntityOfPage": "https://aviperera.com/implementing-ethical-ai-in-small-businesses-a-practical-guide-2024/"
-    },
-    {
-      "@type": "TechArticle",
-      "@id": "https://aviperera.com/best-ai-ethics-training-programs-for-corporations-a-2024-guide/#article",
-      "headline": "Best AI Ethics Training Programs for Corporations: A 2024 Guide",
-      "description": "Discover the top AI ethics training programs for corporations in 2024. Learn how to implement comprehensive ethical AI frameworks and foster responsible AI adoption across your organization.",
-      "url": "https://aviperera.com/best-ai-ethics-training-programs-for-corporations-a-2024-guide/",
-      "datePublished": "2024-10-21T06:07:39",
-      "author": {
-        "@id": "https://aviperera.com/#avi-perera"
-      },
-      "publisher": {
-        "@id": "https://aviperera.com/#avi-perera"
-      },
-      "inLanguage": "en-GB",
-      "mainEntityOfPage": "https://aviperera.com/best-ai-ethics-training-programs-for-corporations-a-2024-guide/"
-    },
-    {
-      "@type": "TechArticle",
-      "@id": "https://aviperera.com/best-ai-regulatory-compliance-tools-for-businesses-2024/#article",
-      "headline": "Best AI Regulatory Compliance Tools for Businesses (2026)",
-      "description": "A rewritten 2026 guide to AI governance and compliance tools, with the updated EU and US rules and an honest view of how to choose.",
-      "url": "https://aviperera.com/best-ai-regulatory-compliance-tools-for-businesses-2024/",
-      "datePublished": "2024-10-20T06:06:13",
-      "author": {
-        "@id": "https://aviperera.com/#avi-perera"
-      },
-      "publisher": {
-        "@id": "https://aviperera.com/#avi-perera"
-      },
-      "inLanguage": "en-GB",
-      "mainEntityOfPage": "https://aviperera.com/best-ai-regulatory-compliance-tools-for-businesses-2024/"
-    },
-    {
-      "@type": "TechArticle",
-      "@id": "https://aviperera.com/the-perfection-trap-thomas-curran-book-summary-notes-highlights/#article",
-      "headline": "The Perfection Trap (Thomas Curran) – Book Summary, Notes & Highlights",
-      "description": "Explore The Perfection Trap by Thomas Curran, a powerful examination of how perfectionism affects mental health and success. Learn practical strategies to break free from societal pressures and embrac",
-      "url": "https://aviperera.com/the-perfection-trap-thomas-curran-book-summary-notes-highlights/",
-      "datePublished": "2024-10-19T06:03:42",
-      "author": {
-        "@id": "https://aviperera.com/#avi-perera"
-      },
-      "publisher": {
-        "@id": "https://aviperera.com/#avi-perera"
-      },
-      "inLanguage": "en-GB",
-      "mainEntityOfPage": "https://aviperera.com/the-perfection-trap-thomas-curran-book-summary-notes-highlights/"
     }
   ]
 }
