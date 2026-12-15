@@ -22,6 +22,70 @@
     },
     {
       "@type": "TechArticle",
+      "@id": "https://aviperera.com/wheres-daddy/#article",
+      "headline": "IDF Where’s Daddy?",
+      "description": "A forensic OSINT and international law dossier examining Israel’s Where’s Daddy?, an automated geospatial tracking and strike timing system deployed alongside Lavender in Gaza. Details nocturnal resid",
+      "url": "https://aviperera.com/wheres-daddy/",
+      "datePublished": "2026-12-15T05:51:00",
+      "author": {
+        "@id": "https://aviperera.com/#avi-perera"
+      },
+      "publisher": {
+        "@id": "https://aviperera.com/#avi-perera"
+      },
+      "inLanguage": "en-GB",
+      "mainEntityOfPage": "https://aviperera.com/wheres-daddy/"
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://aviperera.com/gospel-habsora/#article",
+      "headline": "IDF Gospel (Habsora)",
+      "description": "A forensic OSINT and international law dossier examining Israel’s Gospel (Habsora), Unit 8200’s artificial intelligence target generation engine deployed in Gaza. Covers the automated kill chain, coll",
+      "url": "https://aviperera.com/gospel-habsora/",
+      "datePublished": "2026-12-11T14:16:50",
+      "author": {
+        "@id": "https://aviperera.com/#avi-perera"
+      },
+      "publisher": {
+        "@id": "https://aviperera.com/#avi-perera"
+      },
+      "inLanguage": "en-GB",
+      "mainEntityOfPage": "https://aviperera.com/gospel-habsora/"
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://aviperera.com/boston-dynamics-ls3-alphadog/#article",
+      "headline": "Boston Dynamics LS3 AlphaDog",
+      "description": "Boston Dynamics LS3 (AlphaDog): Technical Dossier and Legal Analysis The Legged Squad Support System (LS3), nicknamed AlphaDog, was the first four-legged robot the United States military seriously tri",
+      "url": "https://aviperera.com/boston-dynamics-ls3-alphadog/",
+      "datePublished": "2026-12-10T10:15:21",
+      "author": {
+        "@id": "https://aviperera.com/#avi-perera"
+      },
+      "publisher": {
+        "@id": "https://aviperera.com/#avi-perera"
+      },
+      "inLanguage": "en-GB",
+      "mainEntityOfPage": "https://aviperera.com/boston-dynamics-ls3-alphadog/"
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://aviperera.com/google-antigravity-review/#article",
+      "headline": "Google Antigravity Review: A Daily User’s Verdict on the Agent-First IDE, 2.0 and the CLI",
+      "description": "I use Google Antigravity daily for multi-agent work. Honest review of 2.0, the IDE and CLI: quotas, Claude 5.5 access, risks and who should use it.",
+      "url": "https://aviperera.com/google-antigravity-review/",
+      "datePublished": "2026-12-09T09:18:27",
+      "author": {
+        "@id": "https://aviperera.com/#avi-perera"
+      },
+      "publisher": {
+        "@id": "https://aviperera.com/#avi-perera"
+      },
+      "inLanguage": "en-GB",
+      "mainEntityOfPage": "https://aviperera.com/google-antigravity-review/"
+    },
+    {
+      "@type": "TechArticle",
       "@id": "https://aviperera.com/tpnw-first-review-conference-2026-analysis/#article",
       "headline": "The First Review Conference of the TPNW (2026): Outcomes, AI–Nuclear Risks, and the Architecture of Nuclear Justice",
       "description": "A comprehensive legal, scientific, and diplomatic analysis of the inaugural TPNW Review Conference (30 Nov – 4 Dec 2026, UN Headquarters), examining its nine consensus decisions, permanent Scientific ",
@@ -840,7 +904,7 @@
       "@type": "TechArticle",
       "@id": "https://aviperera.com/lavender/#article",
       "headline": "IDF Lavender",
-      "description": "Lavender: Technical Dossier & Legal Analysis Lead Paragraph: The Lavender system is an AI-driven Decision Support System (AI-DSS) developed by the Israel Defense Forces’ Unit 8200 to automate the gene",
+      "description": "Lavender is a supervised machine-learning artificial intelligence decision-support system (AI-DSS) developed by Unit 8200 of the Israel Defense Forces (IDF) Military Intelligence Directorate (Aman) to",
       "url": "https://aviperera.com/lavender/",
       "datePublished": "2026-05-12T13:11:57",
       "author": {
@@ -1555,70 +1619,6 @@
       },
       "inLanguage": "en-GB",
       "mainEntityOfPage": "https://aviperera.com/ai-in-healthcare-balancing-innovation-and-patient-rights/"
-    },
-    {
-      "@type": "TechArticle",
-      "@id": "https://aviperera.com/the-role-of-ethics-review-boards-in-ai-research-and-development/#article",
-      "headline": "The Role of Ethics Review Boards in AI Research and Development",
-      "description": "After meeting someone who served on multiple AI ethics review boards over the past decade, including the European AI Ethics Council and two major tech companies’ ethics committees, I’ve learned…",
-      "url": "https://aviperera.com/the-role-of-ethics-review-boards-in-ai-research-and-development/",
-      "datePublished": "2024-10-26T07:54:47",
-      "author": {
-        "@id": "https://aviperera.com/#avi-perera"
-      },
-      "publisher": {
-        "@id": "https://aviperera.com/#avi-perera"
-      },
-      "inLanguage": "en-GB",
-      "mainEntityOfPage": "https://aviperera.com/the-role-of-ethics-review-boards-in-ai-research-and-development/"
-    },
-    {
-      "@type": "TechArticle",
-      "@id": "https://aviperera.com/ai-and-copyright-navigating-intellectual-property-in-the-age-of-machine-creativity/#article",
-      "headline": "AI and Copyright: Navigating Intellectual Property in the Age of Machine Creativity",
-      "description": "Having spent years reading about intellectual property law and artificial intelligence, I’ve watched with fascination as AI has transformed from a theoretical challenge to a practical concern in copyr",
-      "url": "https://aviperera.com/ai-and-copyright-navigating-intellectual-property-in-the-age-of-machine-creativity/",
-      "datePublished": "2024-10-25T07:44:03",
-      "author": {
-        "@id": "https://aviperera.com/#avi-perera"
-      },
-      "publisher": {
-        "@id": "https://aviperera.com/#avi-perera"
-      },
-      "inLanguage": "en-GB",
-      "mainEntityOfPage": "https://aviperera.com/ai-and-copyright-navigating-intellectual-property-in-the-age-of-machine-creativity/"
-    },
-    {
-      "@type": "TechArticle",
-      "@id": "https://aviperera.com/ethical-ai-in-recruitment-ensuring-fair-hiring-practices/#article",
-      "headline": "Ethical AI in Recruitment: Ensuring Fair Hiring Practices",
-      "description": "Hiring is where algorithmic decisions touch people’s livelihoods most directly, and in 2026 it is also where the law has moved fastest. In the last twelve months, the United Kingdom…",
-      "url": "https://aviperera.com/ethical-ai-in-recruitment-ensuring-fair-hiring-practices/",
-      "datePublished": "2024-10-24T07:26:56",
-      "author": {
-        "@id": "https://aviperera.com/#avi-perera"
-      },
-      "publisher": {
-        "@id": "https://aviperera.com/#avi-perera"
-      },
-      "inLanguage": "en-GB",
-      "mainEntityOfPage": "https://aviperera.com/ethical-ai-in-recruitment-ensuring-fair-hiring-practices/"
-    },
-    {
-      "@type": "TechArticle",
-      "@id": "https://aviperera.com/the-impact-of-ai-on-employment-navigating-the-shifting-job-landscape-in-2024/#article",
-      "headline": "The Impact of AI on Employment: Navigating the Shifting Job Landscape",
-      "description": "Discover how AI is transforming the job market in 2024. Learn which careers are at risk, which are emerging, and how to future-proof your career in the age of artificial intelligence.",
-      "url": "https://aviperera.com/the-impact-of-ai-on-employment-navigating-the-shifting-job-landscape-in-2024/",
-      "datePublished": "2024-10-23T06:28:18",
-      "author": {
-        "@id": "https://aviperera.com/#avi-perera"
-      },
-      "publisher": {
-        "@id": "https://aviperera.com/#avi-perera"
-      },
-      "inLanguage": "en-GB",
-      "mainEntityOfPage": "https://aviperera.com/the-impact-of-ai-on-employment-navigating-the-shifting-job-landscape-in-2024/"
     }
   ]
 }
