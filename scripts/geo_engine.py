@@ -58,12 +58,13 @@ def _enable_ipv4_preferred() -> None:
     _IPV4_PATCHED = True
 
 
-def _fetch_text(url: str, accept: str = "application/json,text/xml;q=0.9,*/*;q=0.8", timeout: int = 20, retries: int = 3) -> str:
+def _fetch_text(url: str, accept: str = "application/json,text/xml;q=0.9,*/*;q=0.8", timeout: int = 12, retries: int = 2) -> str:
     last_err = ""
     if shutil.which("curl"):
         for attempt in range(1, retries + 1):
             cmd = [
                 "curl", "-4", "-sS", "-L", "--http2", "--compressed",
+                "--connect-timeout", "8",
                 "--max-time", str(timeout),
                 "-H", f"User-Agent: {CHROME_UA}",
                 "-H", f"Accept: {accept}",
@@ -72,7 +73,7 @@ def _fetch_text(url: str, accept: str = "application/json,text/xml;q=0.9,*/*;q=0
                 url,
             ]
             try:
-                proc = subprocess.run(cmd, capture_output=True, text=True, timeout=timeout + 10, encoding="utf-8", errors="replace")
+                proc = subprocess.run(cmd, capture_output=True, text=True, timeout=timeout + 5, encoding="utf-8", errors="replace")
                 out = proc.stdout or ""
                 if "__HTTP_CODE__:" in out:
                     body, code_str = out.rsplit("\n__HTTP_CODE__:", 1)
@@ -80,14 +81,17 @@ def _fetch_text(url: str, accept: str = "application/json,text/xml;q=0.9,*/*;q=0
                     if 200 <= code < 300 and body.strip():
                         return body
                     last_err = f"curl HTTP {code}"
-                    if code == 404:
+                    if code in (400, 404):
                         raise RuntimeError(last_err)
                 else:
                     last_err = (proc.stderr or f"curl rc={proc.returncode}").strip()
             except Exception as exc:
                 last_err = str(exc)
+                if "HTTP 400" in last_err or "HTTP 404" in last_err:
+                    raise
             if attempt < retries:
-                time.sleep(1.5 * attempt + random.uniform(0.2, 0.8))
+                time.sleep(1.0 * attempt + random.uniform(0.1, 0.5))
+        raise RuntimeError(last_err or "curl fetch failed")
 
     _enable_ipv4_preferred()
     req = urllib.request.Request(url, headers={
@@ -118,7 +122,7 @@ def fetch_posts() -> list:
         for page in range(1, 10):
             url = f"{WP_API_BASE}&page={page}"
             try:
-                raw = _fetch_text(url, accept="application/json", timeout=20, retries=2)
+                raw = _fetch_text(url, accept="application/json", timeout=12, retries=2)
             except Exception as exc:
                 if page > 1 and "400" in str(exc):
                     break
@@ -129,7 +133,7 @@ def fetch_posts() -> list:
             all_posts.extend(batch)
             if len(batch) < 25:
                 break
-            time.sleep(0.5)
+            time.sleep(0.3)
         if all_posts:
             print(f"[OK] Tier 1 (WP REST): fetched {len(all_posts)} articles")
             return all_posts
@@ -314,7 +318,7 @@ def send_weekly_report(plain_text: str, html_content: str, subject: str):
         try:
             chk = subprocess.run(
                 ["gh", "issue", "list", "--state", "open", "--search", "Weekly GEO & Knowledge Graph Brief", "--json", "number", "--jq", "length"],
-                capture_output=True, text=True,
+                capture_output=True, text=True, timeout=20,
             )
             if chk.returncode == 0 and chk.stdout.strip().isdigit() and int(chk.stdout.strip()) > 0:
                 print("[i] Skipping duplicate GEO brief issue; an open brief already exists.")
@@ -324,7 +328,7 @@ def send_weekly_report(plain_text: str, html_content: str, subject: str):
                 "--title", subject,
                 "--body", f"{plain_text}\n\n---\n*Delivered autonomously to {TARGET_EMAIL} via GitHub Actions.*"
             ]
-            res = subprocess.run(cmd, capture_output=True, text=True)
+            res = subprocess.run(cmd, capture_output=True, text=True, timeout=20)
             if res.returncode == 0:
                 print(f"[OK] Report issue dispatched: {res.stdout.strip()}")
             else:
