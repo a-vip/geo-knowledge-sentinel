@@ -2,9 +2,13 @@ name: GEO Knowledge Graph Audit & Weekly Brief
 
 on:
   schedule:
-    # Run weekly on Tuesdays at 02:00 UTC
-    - cron: '0 2 * * 2'
+    # Run weekly on Tuesdays at 02:41 UTC (staggered off busy top-of-hour burst)
+    - cron: '41 2 * * 2'
   workflow_dispatch:
+
+concurrency:
+  group: geo-knowledge-sentinel-main
+  cancel-in-progress: false
 
 permissions:
   contents: write
@@ -22,7 +26,7 @@ jobs:
       - name: Setup Python
         uses: actions/setup-python@v5
         with:
-          python-version: '3.11'
+          python-version: '3.12'
 
       - name: Run Unit Tests
         run: |
@@ -44,4 +48,8 @@ jobs:
           git config --global user.name 'github-actions[bot]'
           git config --global user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add -A output/
-          git diff --staged --quiet || (git commit -m "chore(geo): update Schema.org Knowledge Graph JSON-LD" && git push)
+          if ! git diff --staged --quiet; then
+            git commit -m "chore(geo): update Schema.org Knowledge Graph JSON-LD"
+            git pull --rebase --autostash origin main
+            git push origin main
+          fi
