@@ -1619,6 +1619,838 @@
       },
       "inLanguage": "en-GB",
       "mainEntityOfPage": "https://aviperera.com/ai-in-healthcare-balancing-innovation-and-patient-rights/"
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://aviperera.com/the-role-of-ethics-review-boards-in-ai-research-and-development/#article",
+      "headline": "The Role of Ethics Review Boards in AI Research and Development",
+      "description": "After meeting someone who served on multiple AI ethics review boards over the past decade, including the European AI Ethics Council and two major tech companies’ ethics committees, I’ve learned…",
+      "url": "https://aviperera.com/the-role-of-ethics-review-boards-in-ai-research-and-development/",
+      "datePublished": "2024-10-26T07:54:47",
+      "author": {
+        "@id": "https://aviperera.com/#avi-perera"
+      },
+      "publisher": {
+        "@id": "https://aviperera.com/#avi-perera"
+      },
+      "inLanguage": "en-GB",
+      "mainEntityOfPage": "https://aviperera.com/the-role-of-ethics-review-boards-in-ai-research-and-development/"
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://aviperera.com/ai-and-copyright-navigating-intellectual-property-in-the-age-of-machine-creativity/#article",
+      "headline": "AI and Copyright: Navigating Intellectual Property in the Age of Machine Creativity",
+      "description": "Having spent years reading about intellectual property law and artificial intelligence, I’ve watched with fascination as AI has transformed from a theoretical challenge to a practical concern in copyr",
+      "url": "https://aviperera.com/ai-and-copyright-navigating-intellectual-property-in-the-age-of-machine-creativity/",
+      "datePublished": "2024-10-25T07:44:03",
+      "author": {
+        "@id": "https://aviperera.com/#avi-perera"
+      },
+      "publisher": {
+        "@id": "https://aviperera.com/#avi-perera"
+      },
+      "inLanguage": "en-GB",
+      "mainEntityOfPage": "https://aviperera.com/ai-and-copyright-navigating-intellectual-property-in-the-age-of-machine-creativity/"
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://aviperera.com/ethical-ai-in-recruitment-ensuring-fair-hiring-practices/#article",
+      "headline": "Ethical AI in Recruitment: Ensuring Fair Hiring Practices",
+      "description": "Hiring is where algorithmic decisions touch people’s livelihoods most directly, and in 2026 it is also where the law has moved fastest. In the last twelve months, the United Kingdom…",
+      "url": "https://aviperera.com/ethical-ai-in-recruitment-ensuring-fair-hiring-practices/",
+      "datePublished": "2024-10-24T07:26:56",
+      "author": {
+        "@id": "https://aviperera.com/#avi-perera"
+      },
+      "publisher": {
+        "@id": "https://aviperera.com/#avi-perera"
+      },
+      "inLanguage": "en-GB",
+      "mainEntityOfPage": "https://aviperera.com/ethical-ai-in-recruitment-ensuring-fair-hiring-practices/"
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://aviperera.com/the-impact-of-ai-on-employment-navigating-the-shifting-job-landscape-in-2024/#article",
+      "headline": "The Impact of AI on Employment: Navigating the Shifting Job Landscape",
+      "description": "Discover how AI is transforming the job market in 2024. Learn which careers are at risk, which are emerging, and how to future-proof your career in the age of artificial intelligence.",
+      "url": "https://aviperera.com/the-impact-of-ai-on-employment-navigating-the-shifting-job-landscape-in-2024/",
+      "datePublished": "2024-10-23T06:28:18",
+      "author": {
+        "@id": "https://aviperera.com/#avi-perera"
+      },
+      "publisher": {
+        "@id": "https://aviperera.com/#avi-perera"
+      },
+      "inLanguage": "en-GB",
+      "mainEntityOfPage": "https://aviperera.com/the-impact-of-ai-on-employment-navigating-the-shifting-job-landscape-in-2024/"
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://aviperera.com/implementing-ethical-ai-in-small-businesses-a-practical-guide-2024/#article",
+      "headline": "Implementing Ethical AI in Small Businesses: A Practical Guide (2024)",
+      "description": "Discover how to implement ethical AI in your small business with our comprehensive 2024 guide. Learn practical steps, best practices, and key considerations for responsible AI adoption.",
+      "url": "https://aviperera.com/implementing-ethical-ai-in-small-businesses-a-practical-guide-2024/",
+      "datePublished": "2024-10-22T06:17:42",
+      "author": {
+        "@id": "https://aviperera.com/#avi-perera"
+      },
+      "publisher": {
+        "@id": "https://aviperera.com/#avi-perera"
+      },
+      "inLanguage": "en-GB",
+      "mainEntityOfPage": "https://aviperera.com/implementing-ethical-ai-in-small-businesses-a-practical-guide-2024/"
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://aviperera.com/best-ai-ethics-training-programs-for-corporations-a-2024-guide/#article",
+      "headline": "Best AI Ethics Training Programs for Corporations: A 2024 Guide",
+      "description": "Discover the top AI ethics training programs for corporations in 2024. Learn how to implement comprehensive ethical AI frameworks and foster responsible AI adoption across your organization.",
+      "url": "https://aviperera.com/best-ai-ethics-training-programs-for-corporations-a-2024-guide/",
+      "datePublished": "2024-10-21T06:07:39",
+      "author": {
+        "@id": "https://aviperera.com/#avi-perera"
+      },
+      "publisher": {
+        "@id": "https://aviperera.com/#avi-perera"
+      },
+      "inLanguage": "en-GB",
+      "mainEntityOfPage": "https://aviperera.com/best-ai-ethics-training-programs-for-corporations-a-2024-guide/"
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://aviperera.com/best-ai-regulatory-compliance-tools-for-businesses-2024/#article",
+      "headline": "Best AI Regulatory Compliance Tools for Businesses (2026)",
+      "description": "A rewritten 2026 guide to AI governance and compliance tools, with the updated EU and US rules and an honest view of how to choose.",
+      "url": "https://aviperera.com/best-ai-regulatory-compliance-tools-for-businesses-2024/",
+      "datePublished": "2024-10-20T06:06:13",
+      "author": {
+        "@id": "https://aviperera.com/#avi-perera"
+      },
+      "publisher": {
+        "@id": "https://aviperera.com/#avi-perera"
+      },
+      "inLanguage": "en-GB",
+      "mainEntityOfPage": "https://aviperera.com/best-ai-regulatory-compliance-tools-for-businesses-2024/"
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://aviperera.com/the-perfection-trap-thomas-curran-book-summary-notes-highlights/#article",
+      "headline": "The Perfection Trap (Thomas Curran) – Book Summary, Notes & Highlights",
+      "description": "Explore The Perfection Trap by Thomas Curran, a powerful examination of how perfectionism affects mental health and success. Learn practical strategies to break free from societal pressures and embrac",
+      "url": "https://aviperera.com/the-perfection-trap-thomas-curran-book-summary-notes-highlights/",
+      "datePublished": "2024-10-19T06:03:42",
+      "author": {
+        "@id": "https://aviperera.com/#avi-perera"
+      },
+      "publisher": {
+        "@id": "https://aviperera.com/#avi-perera"
+      },
+      "inLanguage": "en-GB",
+      "mainEntityOfPage": "https://aviperera.com/the-perfection-trap-thomas-curran-book-summary-notes-highlights/"
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://aviperera.com/superintelligence-nick-bostrom-book-summary-notes-highlights/#article",
+      "headline": "Superintelligence (Nick Bostrom) – Book Summary, Notes & Highlights",
+      "description": "Discover Superintelligence by Nick Bostrom, a pioneering exploration of the risks posed by future AI systems surpassing human intelligence. Learn about the challenges in controlling AI and ensuring it",
+      "url": "https://aviperera.com/superintelligence-nick-bostrom-book-summary-notes-highlights/",
+      "datePublished": "2024-10-18T08:26:00",
+      "author": {
+        "@id": "https://aviperera.com/#avi-perera"
+      },
+      "publisher": {
+        "@id": "https://aviperera.com/#avi-perera"
+      },
+      "inLanguage": "en-GB",
+      "mainEntityOfPage": "https://aviperera.com/superintelligence-nick-bostrom-book-summary-notes-highlights/"
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://aviperera.com/finite-and-infinite-games-a-multidisciplinary-analysis/#article",
+      "headline": "Finite and Infinite Games: A Multidisciplinary Analysis",
+      "description": "1. Introduction The concepts of finite and infinite games, introduced by James P. Carse in his 1986 book “Finite and Infinite Games,” provide a powerful framework for understanding various aspects…",
+      "url": "https://aviperera.com/finite-and-infinite-games-a-multidisciplinary-analysis/",
+      "datePublished": "2024-10-17T17:17:19",
+      "author": {
+        "@id": "https://aviperera.com/#avi-perera"
+      },
+      "publisher": {
+        "@id": "https://aviperera.com/#avi-perera"
+      },
+      "inLanguage": "en-GB",
+      "mainEntityOfPage": "https://aviperera.com/finite-and-infinite-games-a-multidisciplinary-analysis/"
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://aviperera.com/human-compatible-stuart-russell-book-summary-notes-highlights/#article",
+      "headline": "Human Compatible (Stuart Russell) – Book Summary, Notes & Highlights",
+      "description": "Dive into Human Compatible by Stuart Russell, an essential read on AI safety. Discover how to design AI systems that align with human values, ensuring they remain beneficial and under human control as",
+      "url": "https://aviperera.com/human-compatible-stuart-russell-book-summary-notes-highlights/",
+      "datePublished": "2024-10-16T07:11:19",
+      "author": {
+        "@id": "https://aviperera.com/#avi-perera"
+      },
+      "publisher": {
+        "@id": "https://aviperera.com/#avi-perera"
+      },
+      "inLanguage": "en-GB",
+      "mainEntityOfPage": "https://aviperera.com/human-compatible-stuart-russell-book-summary-notes-highlights/"
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://aviperera.com/the-alignment-problem-machine-learning-and-human-values-comprehensive-book-summary/#article",
+      "headline": "The Alignment Problem (Brian Christian) – Book Summary, Notes & Highlights",
+      "description": "Discover The Alignment Problem by Brian Christian, a thought-provoking exploration of the ethical challenges in AI. Learn how misaligned AI objectives can have profound consequences, making this book ",
+      "url": "https://aviperera.com/the-alignment-problem-machine-learning-and-human-values-comprehensive-book-summary/",
+      "datePublished": "2024-10-16T06:03:56",
+      "author": {
+        "@id": "https://aviperera.com/#avi-perera"
+      },
+      "publisher": {
+        "@id": "https://aviperera.com/#avi-perera"
+      },
+      "inLanguage": "en-GB",
+      "mainEntityOfPage": "https://aviperera.com/the-alignment-problem-machine-learning-and-human-values-comprehensive-book-summary/"
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://aviperera.com/international-relations-jobs-your-guide-to-a-global-career/#article",
+      "headline": "International Relations Jobs: Your Guide to a Global Career",
+      "description": "Are you fascinated by world politics, diplomacy, and global issues? A career in international relations might be your ticket to making a real difference on the world stage! 🚀 In…",
+      "url": "https://aviperera.com/international-relations-jobs-your-guide-to-a-global-career/",
+      "datePublished": "2024-10-15T14:28:52",
+      "author": {
+        "@id": "https://aviperera.com/#avi-perera"
+      },
+      "publisher": {
+        "@id": "https://aviperera.com/#avi-perera"
+      },
+      "inLanguage": "en-GB",
+      "mainEntityOfPage": "https://aviperera.com/international-relations-jobs-your-guide-to-a-global-career/"
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://aviperera.com/supercharge-your-startup-a-science-backed-guide-to-entrepreneurial-productivity%f0%9f%9a%80/#article",
+      "headline": "Supercharge Your Startup: A Science-Backed Guide to Entrepreneurial Productivity🚀",
+      "description": "Hey there, aspiring entrepreneur! 👋 Ready to turn your brilliant business idea into reality without working yourself into the ground? You’ve come to the right place! Let’s dive into some…",
+      "url": "https://aviperera.com/supercharge-your-startup-a-science-backed-guide-to-entrepreneurial-productivity%f0%9f%9a%80/",
+      "datePublished": "2024-10-14T09:40:38",
+      "author": {
+        "@id": "https://aviperera.com/#avi-perera"
+      },
+      "publisher": {
+        "@id": "https://aviperera.com/#avi-perera"
+      },
+      "inLanguage": "en-GB",
+      "mainEntityOfPage": "https://aviperera.com/supercharge-your-startup-a-science-backed-guide-to-entrepreneurial-productivity%f0%9f%9a%80/"
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://aviperera.com/24-hours-in-beijing-a-whirlwind-layover-adventure/#article",
+      "headline": "24 Hours in Beijing: A Whirlwind Layover Adventure",
+      "description": "Hey there, fellow travellers! I’ve got a wild story to share about my recent layover in Beijing. Talk about making the most of a short stay! Let me tell you,…",
+      "url": "https://aviperera.com/24-hours-in-beijing-a-whirlwind-layover-adventure/",
+      "datePublished": "2024-10-13T16:32:02",
+      "author": {
+        "@id": "https://aviperera.com/#avi-perera"
+      },
+      "publisher": {
+        "@id": "https://aviperera.com/#avi-perera"
+      },
+      "inLanguage": "en-GB",
+      "mainEntityOfPage": "https://aviperera.com/24-hours-in-beijing-a-whirlwind-layover-adventure/"
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://aviperera.com/the-lean-startup-eric-ries-book-summary-notes-highlights/#article",
+      "headline": "The Lean Startup (Eric Ries) – Book Summary, Notes & Highlights",
+      "description": "Explore The Lean Startup by Eric Ries, a groundbreaking guide for entrepreneurs. Learn how to apply lean methodology to rapidly test ideas, adapt to customer feedback, and build successful startups. P",
+      "url": "https://aviperera.com/the-lean-startup-eric-ries-book-summary-notes-highlights/",
+      "datePublished": "2024-10-13T13:31:27",
+      "author": {
+        "@id": "https://aviperera.com/#avi-perera"
+      },
+      "publisher": {
+        "@id": "https://aviperera.com/#avi-perera"
+      },
+      "inLanguage": "en-GB",
+      "mainEntityOfPage": "https://aviperera.com/the-lean-startup-eric-ries-book-summary-notes-highlights/"
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://aviperera.com/the-4-hour-workweek-tim-ferriss-book-summary-notes-highlights/#article",
+      "headline": "The 4-Hour Workweek (Tim Ferriss) – Book Summary, Notes & Highlights",
+      "description": "Discover key insights from Timothy Ferriss’s “The 4-Hour Workweek” in this detailed summary. Learn how to escape the 9-5 grind, embrace lifestyle design, and maximize productivity through the DEAL fra",
+      "url": "https://aviperera.com/the-4-hour-workweek-tim-ferriss-book-summary-notes-highlights/",
+      "datePublished": "2024-10-13T01:15:19",
+      "author": {
+        "@id": "https://aviperera.com/#avi-perera"
+      },
+      "publisher": {
+        "@id": "https://aviperera.com/#avi-perera"
+      },
+      "inLanguage": "en-GB",
+      "mainEntityOfPage": "https://aviperera.com/the-4-hour-workweek-tim-ferriss-book-summary-notes-highlights/"
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://aviperera.com/atomic-habits-james-clear-book-summary-notes-highlights/#article",
+      "headline": "Atomic Habits (James Clear) – Book Summary, Notes & Highlights",
+      "description": "AuthorJames Clear PublishedApril 2018 FocusBuilding good habits and breaking bad ones through small, incremental changes Key ConceptThe power of tiny habits to create significant long-term improvement",
+      "url": "https://aviperera.com/atomic-habits-james-clear-book-summary-notes-highlights/",
+      "datePublished": "2024-10-13T00:26:02",
+      "author": {
+        "@id": "https://aviperera.com/#avi-perera"
+      },
+      "publisher": {
+        "@id": "https://aviperera.com/#avi-perera"
+      },
+      "inLanguage": "en-GB",
+      "mainEntityOfPage": "https://aviperera.com/atomic-habits-james-clear-book-summary-notes-highlights/"
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://aviperera.com/unlock-your-email-marketing-potential-with-kit-formerly-convertkit-a-user-friendly-guide/#article",
+      "headline": "Unlock Your Email Marketing Potential with Kit (formerly ConvertKit: A User-Friendly Guide",
+      "description": "Take your email marketing game to the next level with Kit (formerly ConvertKit) – the email marketing platform that’s been making waves in the creator community. Whether you’re a blogger, podcaster, o",
+      "url": "https://aviperera.com/unlock-your-email-marketing-potential-with-kit-formerly-convertkit-a-user-friendly-guide/",
+      "datePublished": "2024-10-12T20:56:11",
+      "author": {
+        "@id": "https://aviperera.com/#avi-perera"
+      },
+      "publisher": {
+        "@id": "https://aviperera.com/#avi-perera"
+      },
+      "inLanguage": "en-GB",
+      "mainEntityOfPage": "https://aviperera.com/unlock-your-email-marketing-potential-with-kit-formerly-convertkit-a-user-friendly-guide/"
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://aviperera.com/getting-over-the-fear-of-blogging/#article",
+      "headline": "Getting over the fear of blogging",
+      "description": "Starting something new can feel daunting, especially when you’re battling self-doubt. In this post, I explore personal concerns and how advice from others helped me overcome self-limiting beliefs. If ",
+      "url": "https://aviperera.com/getting-over-the-fear-of-blogging/",
+      "datePublished": "2024-10-12T15:42:10",
+      "author": {
+        "@id": "https://aviperera.com/#avi-perera"
+      },
+      "publisher": {
+        "@id": "https://aviperera.com/#avi-perera"
+      },
+      "inLanguage": "en-GB",
+      "mainEntityOfPage": "https://aviperera.com/getting-over-the-fear-of-blogging/"
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://aviperera.com/factfulness-hans-rosling-book-summary-notes-highlights/#article",
+      "headline": "Factfulness (Hans Rosling) – Book Summary, Notes & Highlights",
+      "description": "Discover how Hans Rosling’s “Factfulness” challenges our preconceptions and offers a data-driven, optimistic view of global progress. Learn why this groundbreaking book is a must-read for anyone inter",
+      "url": "https://aviperera.com/factfulness-hans-rosling-book-summary-notes-highlights/",
+      "datePublished": "2024-10-11T11:48:35",
+      "author": {
+        "@id": "https://aviperera.com/#avi-perera"
+      },
+      "publisher": {
+        "@id": "https://aviperera.com/#avi-perera"
+      },
+      "inLanguage": "en-GB",
+      "mainEntityOfPage": "https://aviperera.com/factfulness-hans-rosling-book-summary-notes-highlights/"
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://aviperera.com/how-to-optimize-a-website-by-eliminating-render-blocking-resources/#article",
+      "headline": "How to Optimize a Website by Eliminating Render-Blocking Resources",
+      "description": "I recently embarked on a quest to optimise my website’s performance. Let me walk you through the techniques I employed and what was learned along the way. What are Render-Blocking…",
+      "url": "https://aviperera.com/how-to-optimize-a-website-by-eliminating-render-blocking-resources/",
+      "datePublished": "2024-10-10T10:14:38",
+      "author": {
+        "@id": "https://aviperera.com/#avi-perera"
+      },
+      "publisher": {
+        "@id": "https://aviperera.com/#avi-perera"
+      },
+      "inLanguage": "en-GB",
+      "mainEntityOfPage": "https://aviperera.com/how-to-optimize-a-website-by-eliminating-render-blocking-resources/"
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://aviperera.com/gdpr-and-ai-navigating-data-protection-in-machine-learning/#article",
+      "headline": "GDPR and AI: Navigating Data Protection in Machine Learning",
+      "description": "Explore the intricate relationship between GDPR and AI, uncovering key challenges and solutions for ensuring data protection in machine learning. Learn how to navigate this complex landscape effective",
+      "url": "https://aviperera.com/gdpr-and-ai-navigating-data-protection-in-machine-learning/",
+      "datePublished": "2024-10-09T17:27:31",
+      "author": {
+        "@id": "https://aviperera.com/#avi-perera"
+      },
+      "publisher": {
+        "@id": "https://aviperera.com/#avi-perera"
+      },
+      "inLanguage": "en-GB",
+      "mainEntityOfPage": "https://aviperera.com/gdpr-and-ai-navigating-data-protection-in-machine-learning/"
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://aviperera.com/the-new-cold-war-how-ai-is-reshaping-global-power-dynamics/#article",
+      "headline": "The New Cold War: How AI is Reshaping Global Power Dynamics",
+      "description": "In an era where bits and bytes wield as much influence as bombs and bullets, artificial intelligence (AI) has emerged as the new frontier in global power struggles. As nations…",
+      "url": "https://aviperera.com/the-new-cold-war-how-ai-is-reshaping-global-power-dynamics/",
+      "datePublished": "2024-10-08T11:14:45",
+      "author": {
+        "@id": "https://aviperera.com/#avi-perera"
+      },
+      "publisher": {
+        "@id": "https://aviperera.com/#avi-perera"
+      },
+      "inLanguage": "en-GB",
+      "mainEntityOfPage": "https://aviperera.com/the-new-cold-war-how-ai-is-reshaping-global-power-dynamics/"
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://aviperera.com/explainable-ai-shedding-light-on-the-black-box-of-machine-learning/#article",
+      "headline": "Explainable AI: Shedding Light on the Black Box of Machine Learning",
+      "description": "Explore the world of Explainable AI and discover how it’s making complex machine learning models more transparent and trustworthy. Learn about its importance, techniques, and real-world applications.",
+      "url": "https://aviperera.com/explainable-ai-shedding-light-on-the-black-box-of-machine-learning/",
+      "datePublished": "2024-10-07T08:20:28",
+      "author": {
+        "@id": "https://aviperera.com/#avi-perera"
+      },
+      "publisher": {
+        "@id": "https://aviperera.com/#avi-perera"
+      },
+      "inLanguage": "en-GB",
+      "mainEntityOfPage": "https://aviperera.com/explainable-ai-shedding-light-on-the-black-box-of-machine-learning/"
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://aviperera.com/ai-and-privacy-protecting-personal-data-in-the-age-of-machine-learning/#article",
+      "headline": "AI and Privacy: Protecting Personal Data in the Age of Machine Learning",
+      "description": "In an era where artificial intelligence (AI) and machine learning (ML) are revolutionizing industries and reshaping our daily lives, a critical concern has emerged at the forefront of technological di",
+      "url": "https://aviperera.com/ai-and-privacy-protecting-personal-data-in-the-age-of-machine-learning/",
+      "datePublished": "2024-10-07T03:34:57",
+      "author": {
+        "@id": "https://aviperera.com/#avi-perera"
+      },
+      "publisher": {
+        "@id": "https://aviperera.com/#avi-perera"
+      },
+      "inLanguage": "en-GB",
+      "mainEntityOfPage": "https://aviperera.com/ai-and-privacy-protecting-personal-data-in-the-age-of-machine-learning/"
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://aviperera.com/7-essential-books-on-ai-governance-every-leader-should-read/#article",
+      "headline": "7 Essential Books on AI Governance Every Leader Should Read",
+      "description": "Discover 7 essential books on AI governance that every leader should read. These insightful and accessible reads offer valuable perspectives for leaders, business owners, and anyone interested in AI.",
+      "url": "https://aviperera.com/7-essential-books-on-ai-governance-every-leader-should-read/",
+      "datePublished": "2024-10-06T07:01:26",
+      "author": {
+        "@id": "https://aviperera.com/#avi-perera"
+      },
+      "publisher": {
+        "@id": "https://aviperera.com/#avi-perera"
+      },
+      "inLanguage": "en-GB",
+      "mainEntityOfPage": "https://aviperera.com/7-essential-books-on-ai-governance-every-leader-should-read/"
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://aviperera.com/the-secretary-problem-optimal-stopping-in-decision-making/#article",
+      "headline": "The Secretary Problem: Optimal Stopping in Decision Making",
+      "description": "In the realm of probability theory and decision making, few problems have captivated mathematicians, economists, and computer scientists quite like the Secretary Problem. Also known as the Marriage Pr",
+      "url": "https://aviperera.com/the-secretary-problem-optimal-stopping-in-decision-making/",
+      "datePublished": "2024-10-05T10:14:16",
+      "author": {
+        "@id": "https://aviperera.com/#avi-perera"
+      },
+      "publisher": {
+        "@id": "https://aviperera.com/#avi-perera"
+      },
+      "inLanguage": "en-GB",
+      "mainEntityOfPage": "https://aviperera.com/the-secretary-problem-optimal-stopping-in-decision-making/"
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://aviperera.com/understanding-algorithmic-bias-in-ai-systems/#article",
+      "headline": "Understanding Algorithmic Bias in AI Systems",
+      "description": "Explore the intricacies of algorithmic bias in AI systems. Learn about its causes, impacts, and solutions in this comprehensive guide.",
+      "url": "https://aviperera.com/understanding-algorithmic-bias-in-ai-systems/",
+      "datePublished": "2024-10-04T19:43:46",
+      "author": {
+        "@id": "https://aviperera.com/#avi-perera"
+      },
+      "publisher": {
+        "@id": "https://aviperera.com/#avi-perera"
+      },
+      "inLanguage": "en-GB",
+      "mainEntityOfPage": "https://aviperera.com/understanding-algorithmic-bias-in-ai-systems/"
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://aviperera.com/the-ethical-implications-of-ai-in-warfare-and-defence-a-comprehensive-perspective/#article",
+      "headline": "The Ethical Implications of AI in Warfare and Defence: A Comprehensive Perspective",
+      "description": "Explore the complex ethical landscape of AI in warfare and defence through the eyes of a Cambridge student. Uncover the challenges, benefits, and potential consequences of military AI.",
+      "url": "https://aviperera.com/the-ethical-implications-of-ai-in-warfare-and-defence-a-comprehensive-perspective/",
+      "datePublished": "2024-10-02T14:33:43",
+      "author": {
+        "@id": "https://aviperera.com/#avi-perera"
+      },
+      "publisher": {
+        "@id": "https://aviperera.com/#avi-perera"
+      },
+      "inLanguage": "en-GB",
+      "mainEntityOfPage": "https://aviperera.com/the-ethical-implications-of-ai-in-warfare-and-defence-a-comprehensive-perspective/"
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://aviperera.com/how-to-start-a-thriving-online-business-with-shopify-in-2024-a-step-by-step-guide/#article",
+      "headline": "How to Start a Thriving Online Business with Shopify in 2024: A Step-by-Step Guide",
+      "description": "Discover how to launch your dream online business with Shopify in 2024. Our comprehensive guide covers everything from setup to success strategies. Start selling today!",
+      "url": "https://aviperera.com/how-to-start-a-thriving-online-business-with-shopify-in-2024-a-step-by-step-guide/",
+      "datePublished": "2024-10-01T09:17:14",
+      "author": {
+        "@id": "https://aviperera.com/#avi-perera"
+      },
+      "publisher": {
+        "@id": "https://aviperera.com/#avi-perera"
+      },
+      "inLanguage": "en-GB",
+      "mainEntityOfPage": "https://aviperera.com/how-to-start-a-thriving-online-business-with-shopify-in-2024-a-step-by-step-guide/"
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://aviperera.com/how-to-find-cheap-flights-insider-tips-and-tricks-for-2024/#article",
+      "headline": "How to Find Cheap Flights: Insider Tips and Tricks for 2024",
+      "description": "Discover proven strategies to score cheap flights in 2024. Our insider tips will help you save money and travel more, whether you’re a budget backpacker or a luxury traveller.",
+      "url": "https://aviperera.com/how-to-find-cheap-flights-insider-tips-and-tricks-for-2024/",
+      "datePublished": "2024-09-30T20:24:25",
+      "author": {
+        "@id": "https://aviperera.com/#avi-perera"
+      },
+      "publisher": {
+        "@id": "https://aviperera.com/#avi-perera"
+      },
+      "inLanguage": "en-GB",
+      "mainEntityOfPage": "https://aviperera.com/how-to-find-cheap-flights-insider-tips-and-tricks-for-2024/"
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://aviperera.com/notion-ai-a-students-take-on-the-future-of-productivity-in-2024/#article",
+      "headline": "Notion AI: A Student’s Take on the Future of Productivity in 2024",
+      "description": "Hey there! If you’re anything like me, you’ve probably spent countless hours trying to juggle assignments, research papers, and group projects. It’s a lot, right? Well, I’ve recently stumbled upon…",
+      "url": "https://aviperera.com/notion-ai-a-students-take-on-the-future-of-productivity-in-2024/",
+      "datePublished": "2024-09-30T19:34:52",
+      "author": {
+        "@id": "https://aviperera.com/#avi-perera"
+      },
+      "publisher": {
+        "@id": "https://aviperera.com/#avi-perera"
+      },
+      "inLanguage": "en-GB",
+      "mainEntityOfPage": "https://aviperera.com/notion-ai-a-students-take-on-the-future-of-productivity-in-2024/"
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://aviperera.com/how-to-study/#article",
+      "headline": "How to Study",
+      "description": "A rewritten, research-backed guide to studying that draws on cognitive science, neuroscience, philosophy and mathematics, and corrects common myths.",
+      "url": "https://aviperera.com/how-to-study/",
+      "datePublished": "2024-09-29T23:35:14",
+      "author": {
+        "@id": "https://aviperera.com/#avi-perera"
+      },
+      "publisher": {
+        "@id": "https://aviperera.com/#avi-perera"
+      },
+      "inLanguage": "en-GB",
+      "mainEntityOfPage": "https://aviperera.com/how-to-study/"
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://aviperera.com/notion-the-all-in-one-workspace-for-modern-productivity-in-2024/#article",
+      "headline": "Notion: The All-in-One Workspace for Modern Productivity in 2024",
+      "description": "In today’s fast-paced digital world, staying organised and productive can feel like a Herculean task. But what if I told you there’s a tool that can revolutionise the way you…",
+      "url": "https://aviperera.com/notion-the-all-in-one-workspace-for-modern-productivity-in-2024/",
+      "datePublished": "2024-09-29T14:19:57",
+      "author": {
+        "@id": "https://aviperera.com/#avi-perera"
+      },
+      "publisher": {
+        "@id": "https://aviperera.com/#avi-perera"
+      },
+      "inLanguage": "en-GB",
+      "mainEntityOfPage": "https://aviperera.com/notion-the-all-in-one-workspace-for-modern-productivity-in-2024/"
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://aviperera.com/from-doubt-to-confidence-building-academic-self-esteem/#article",
+      "headline": "From Doubt to Confidence: Building Academic Self-Esteem",
+      "description": "Discover effective strategies to boost your academic self-esteem, overcome self-doubt, and achieve success in your studies. Learn how to build confidence and thrive in your academic journey.",
+      "url": "https://aviperera.com/from-doubt-to-confidence-building-academic-self-esteem/",
+      "datePublished": "2024-09-27T13:40:01",
+      "author": {
+        "@id": "https://aviperera.com/#avi-perera"
+      },
+      "publisher": {
+        "@id": "https://aviperera.com/#avi-perera"
+      },
+      "inLanguage": "en-GB",
+      "mainEntityOfPage": "https://aviperera.com/from-doubt-to-confidence-building-academic-self-esteem/"
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://aviperera.com/10-principles-of-responsible-ai-development-a-2024-guide-for-ethical-innovation/#article",
+      "headline": "10 Principles of Responsible AI Development: A 2024 Guide for Ethical Innovation",
+      "description": "Discover the 10 essential principles of responsible AI development in 2024. Learn how to create ethical, transparent, and beneficial AI systems in this comprehensive guide.",
+      "url": "https://aviperera.com/10-principles-of-responsible-ai-development-a-2024-guide-for-ethical-innovation/",
+      "datePublished": "2024-09-26T11:55:42",
+      "author": {
+        "@id": "https://aviperera.com/#avi-perera"
+      },
+      "publisher": {
+        "@id": "https://aviperera.com/#avi-perera"
+      },
+      "inLanguage": "en-GB",
+      "mainEntityOfPage": "https://aviperera.com/10-principles-of-responsible-ai-development-a-2024-guide-for-ethical-innovation/"
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://aviperera.com/ai-ethics-basics-a-comprehensive-guide-for-beginners-in-2024/#article",
+      "headline": "AI Ethics Basics: A Comprehensive Guide for Beginners in 2024",
+      "description": "Discover the fundamental principles of AI ethics in 2024. Learn about key issues, challenges, and best practices in this comprehensive guide to AI ethics basics.",
+      "url": "https://aviperera.com/ai-ethics-basics-a-comprehensive-guide-for-beginners-in-2024/",
+      "datePublished": "2024-09-25T16:52:11",
+      "author": {
+        "@id": "https://aviperera.com/#avi-perera"
+      },
+      "publisher": {
+        "@id": "https://aviperera.com/#avi-perera"
+      },
+      "inLanguage": "en-GB",
+      "mainEntityOfPage": "https://aviperera.com/ai-ethics-basics-a-comprehensive-guide-for-beginners-in-2024/"
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://aviperera.com/mastering-project-management-in-notion-a-comprehensive-guide/#article",
+      "headline": "Mastering Project Management in Notion: A Comprehensive Guide",
+      "description": "Introduction to Project Management in Notion Project management is a crucial discipline that encompasses the planning, execution, and monitoring of specific projects with the aim of achieving desired ",
+      "url": "https://aviperera.com/mastering-project-management-in-notion-a-comprehensive-guide/",
+      "datePublished": "2024-09-22T05:38:36",
+      "author": {
+        "@id": "https://aviperera.com/#avi-perera"
+      },
+      "publisher": {
+        "@id": "https://aviperera.com/#avi-perera"
+      },
+      "inLanguage": "en-GB",
+      "mainEntityOfPage": "https://aviperera.com/mastering-project-management-in-notion-a-comprehensive-guide/"
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://aviperera.com/building-your-personal-knowledge-management-system-in-notion/#article",
+      "headline": "Building Your Personal Knowledge Management System in Notion",
+      "description": "Introduction to Knowledge Management Knowledge management (KM) refers to the systematic process of creating, sharing, using, and managing the knowledge and information of an organization or individual",
+      "url": "https://aviperera.com/building-your-personal-knowledge-management-system-in-notion/",
+      "datePublished": "2024-09-21T22:01:25",
+      "author": {
+        "@id": "https://aviperera.com/#avi-perera"
+      },
+      "publisher": {
+        "@id": "https://aviperera.com/#avi-perera"
+      },
+      "inLanguage": "en-GB",
+      "mainEntityOfPage": "https://aviperera.com/building-your-personal-knowledge-management-system-in-notion/"
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://aviperera.com/digital-detox-destinations-how-to-unplug-from-tech-while-traveling/#article",
+      "headline": "Digital Detox Destinations: How to Unplug from Tech While Traveling",
+      "description": "Introduction to Digital Detox In an age where technological advancements shape nearly every aspect of our lives, the concept of digital detox has emerged as an essential practice for individuals…",
+      "url": "https://aviperera.com/digital-detox-destinations-how-to-unplug-from-tech-while-traveling/",
+      "datePublished": "2024-09-21T20:24:04",
+      "author": {
+        "@id": "https://aviperera.com/#avi-perera"
+      },
+      "publisher": {
+        "@id": "https://aviperera.com/#avi-perera"
+      },
+      "inLanguage": "en-GB",
+      "mainEntityOfPage": "https://aviperera.com/digital-detox-destinations-how-to-unplug-from-tech-while-traveling/"
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://aviperera.com/best-vpns-for-traveling-in-2024-stay-secure-while-you-explore/#article",
+      "headline": "Best VPNs for Traveling in 2024: Stay Secure While You Explore",
+      "description": "Introduction: The Importance of Online Security While Traveling As the world increasingly embraces digital connectivity, the significance of online security for travelers and digital nomads has never ",
+      "url": "https://aviperera.com/best-vpns-for-traveling-in-2024-stay-secure-while-you-explore/",
+      "datePublished": "2024-09-21T20:01:18",
+      "author": {
+        "@id": "https://aviperera.com/#avi-perera"
+      },
+      "publisher": {
+        "@id": "https://aviperera.com/#avi-perera"
+      },
+      "inLanguage": "en-GB",
+      "mainEntityOfPage": "https://aviperera.com/best-vpns-for-traveling-in-2024-stay-secure-while-you-explore/"
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://aviperera.com/top-7-most-tech-savvy-cities-to-live-and-work-remotely/#article",
+      "headline": "Top 7 Most Tech-Savvy Cities to Live and Work Remotely",
+      "description": "Introduction to the Rise of Remote Work The landscape of work has undergone significant transformation in recent years, particularly with the advent of technology that has enabled employees to perform",
+      "url": "https://aviperera.com/top-7-most-tech-savvy-cities-to-live-and-work-remotely/",
+      "datePublished": "2024-09-21T19:56:41",
+      "author": {
+        "@id": "https://aviperera.com/#avi-perera"
+      },
+      "publisher": {
+        "@id": "https://aviperera.com/#avi-perera"
+      },
+      "inLanguage": "en-GB",
+      "mainEntityOfPage": "https://aviperera.com/top-7-most-tech-savvy-cities-to-live-and-work-remotely/"
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://aviperera.com/5g-and-its-impact-on-the-future-of-travel-connectivity/#article",
+      "headline": "5G and Its Impact on the Future of Travel Connectivity",
+      "description": "Introduction to 5G Technology 5G technology represents the fifth generation of mobile communication systems, significantly enhancing the capabilities offered by its predecessors, namely 4G and 3G. Whi",
+      "url": "https://aviperera.com/5g-and-its-impact-on-the-future-of-travel-connectivity/",
+      "datePublished": "2024-09-21T19:49:25",
+      "author": {
+        "@id": "https://aviperera.com/#avi-perera"
+      },
+      "publisher": {
+        "@id": "https://aviperera.com/#avi-perera"
+      },
+      "inLanguage": "en-GB",
+      "mainEntityOfPage": "https://aviperera.com/5g-and-its-impact-on-the-future-of-travel-connectivity/"
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://aviperera.com/the-best-website-builders-for-travel-agencies-and-tour-operators-crafting-your-digital-adventure/#article",
+      "headline": "The Best Website Builders for Travel Agencies and Tour Operators: Crafting Your Digital Adventure",
+      "description": "Introduction In today’s rapidly evolving digital landscape, the travel industry is witnessing a significant transformation in how businesses operate and engage with customers. The necessity for a robu",
+      "url": "https://aviperera.com/the-best-website-builders-for-travel-agencies-and-tour-operators-crafting-your-digital-adventure/",
+      "datePublished": "2024-09-21T19:40:33",
+      "author": {
+        "@id": "https://aviperera.com/#avi-perera"
+      },
+      "publisher": {
+        "@id": "https://aviperera.com/#avi-perera"
+      },
+      "inLanguage": "en-GB",
+      "mainEntityOfPage": "https://aviperera.com/the-best-website-builders-for-travel-agencies-and-tour-operators-crafting-your-digital-adventure/"
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://aviperera.com/how-to-build-a-travel-blog-with-shopify-a-step-by-step-guide/#article",
+      "headline": "How to Build a Travel Blog with Shopify: A Step-by-Step Guide",
+      "description": "Introduction to Travel Blogging In recent years, travel blogging has emerged as a popular avenue for individuals wishing to document their journeys, share experiences, and connect with a global audien",
+      "url": "https://aviperera.com/how-to-build-a-travel-blog-with-shopify-a-step-by-step-guide/",
+      "datePublished": "2024-09-21T19:34:23",
+      "author": {
+        "@id": "https://aviperera.com/#avi-perera"
+      },
+      "publisher": {
+        "@id": "https://aviperera.com/#avi-perera"
+      },
+      "inLanguage": "en-GB",
+      "mainEntityOfPage": "https://aviperera.com/how-to-build-a-travel-blog-with-shopify-a-step-by-step-guide/"
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://aviperera.com/how-ai-is-revolutionising-travel-planning-best-tools-for-2024/#article",
+      "headline": "How AI is Revolutionising Travel Planning: Best Tools for 2024",
+      "description": "AI in Travel Artificial intelligence (AI) has emerged as a transformative force in various industries, and the travel sector is no exception. Over recent years, AI technologies have witnessed rapid…",
+      "url": "https://aviperera.com/how-ai-is-revolutionising-travel-planning-best-tools-for-2024/",
+      "datePublished": "2024-09-21T19:31:18",
+      "author": {
+        "@id": "https://aviperera.com/#avi-perera"
+      },
+      "publisher": {
+        "@id": "https://aviperera.com/#avi-perera"
+      },
+      "inLanguage": "en-GB",
+      "mainEntityOfPage": "https://aviperera.com/how-ai-is-revolutionising-travel-planning-best-tools-for-2024/"
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://aviperera.com/the-ultimate-guide-to-combining-travel-and-remote-work-in-2024/#article",
+      "headline": "The Ultimate Guide to Combining Travel and Remote Work in 2024",
+      "description": "Introduction to Remote Work and Travel The concept of combining travel and remote work has gained significant traction in recent years, particularly as advancements in technology have made it increasi",
+      "url": "https://aviperera.com/the-ultimate-guide-to-combining-travel-and-remote-work-in-2024/",
+      "datePublished": "2024-09-21T19:21:11",
+      "author": {
+        "@id": "https://aviperera.com/#avi-perera"
+      },
+      "publisher": {
+        "@id": "https://aviperera.com/#avi-perera"
+      },
+      "inLanguage": "en-GB",
+      "mainEntityOfPage": "https://aviperera.com/the-ultimate-guide-to-combining-travel-and-remote-work-in-2024/"
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://aviperera.com/overcoming-imposter-syndrome-practical-strategies-for-enhanced-productivity/#article",
+      "headline": "Overcoming Imposter Syndrome: Practical Strategies for Enhanced Productivity",
+      "description": "Introduction In today’s fast-paced professional landscape, productivity serves as a cornerstone for personal and organizational success. For many, the path to achieving optimal productivity is often o",
+      "url": "https://aviperera.com/overcoming-imposter-syndrome-practical-strategies-for-enhanced-productivity/",
+      "datePublished": "2024-09-21T17:00:24",
+      "author": {
+        "@id": "https://aviperera.com/#avi-perera"
+      },
+      "publisher": {
+        "@id": "https://aviperera.com/#avi-perera"
+      },
+      "inLanguage": "en-GB",
+      "mainEntityOfPage": "https://aviperera.com/overcoming-imposter-syndrome-practical-strategies-for-enhanced-productivity/"
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://aviperera.com/ultimate-guide-to-boosting-your-productivity-overcoming-procrastination-and-reaching-your-goals/#article",
+      "headline": "Ultimate Guide to Boosting Your Productivity: Overcoming Procrastination and Reaching Your Goals",
+      "description": "Understanding Productivity and Procrastination Productivity is a multifaceted concept that encompasses the efficiency and effectiveness with which individuals or teams accomplish tasks. In a business ",
+      "url": "https://aviperera.com/ultimate-guide-to-boosting-your-productivity-overcoming-procrastination-and-reaching-your-goals/",
+      "datePublished": "2024-09-21T16:53:15",
+      "author": {
+        "@id": "https://aviperera.com/#avi-perera"
+      },
+      "publisher": {
+        "@id": "https://aviperera.com/#avi-perera"
+      },
+      "inLanguage": "en-GB",
+      "mainEntityOfPage": "https://aviperera.com/ultimate-guide-to-boosting-your-productivity-overcoming-procrastination-and-reaching-your-goals/"
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://aviperera.com/boost-your-productivity-simple-strategies-for-a-more-efficient-you/#article",
+      "headline": "Boost Your Productivity: Simple Strategies for a More Efficient You",
+      "description": "Introduction Productivity is a fundamental aspect of both personal and professional success. It represents the efficiency and effectiveness with which individuals accomplish their tasks and achieve th",
+      "url": "https://aviperera.com/boost-your-productivity-simple-strategies-for-a-more-efficient-you/",
+      "datePublished": "2024-09-21T16:36:31",
+      "author": {
+        "@id": "https://aviperera.com/#avi-perera"
+      },
+      "publisher": {
+        "@id": "https://aviperera.com/#avi-perera"
+      },
+      "inLanguage": "en-GB",
+      "mainEntityOfPage": "https://aviperera.com/boost-your-productivity-simple-strategies-for-a-more-efficient-you/"
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://aviperera.com/top-3-best-web-hosting-platforms-for-blogging-in-2024/#article",
+      "headline": "Top 3 Best Web Hosting Platforms for Blogging in 2024",
+      "description": "Starting a blog can feel overwhelming, but one of the first (and most important) decisions you’ll make is choosing a reliable web hosting platform. Whether you’re a seasoned blogger or…",
+      "url": "https://aviperera.com/top-3-best-web-hosting-platforms-for-blogging-in-2024/",
+      "datePublished": "2024-09-19T18:59:03",
+      "author": {
+        "@id": "https://aviperera.com/#avi-perera"
+      },
+      "publisher": {
+        "@id": "https://aviperera.com/#avi-perera"
+      },
+      "inLanguage": "en-GB",
+      "mainEntityOfPage": "https://aviperera.com/top-3-best-web-hosting-platforms-for-blogging-in-2024/"
     }
   ]
 }
